@@ -36,7 +36,7 @@ This repository is dedicated to providing structured and detailed learning paths
 - [Back-End Development](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/Back%E2%80%90end-Development)
 - [Full-Stack Development](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/Full-Stack-Development)
 - [Data Structures and Algorithms](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/Data-Structures-and-Algorithms)
-- DevOps and Infrastructure
+- [DevOps and Infrastructure](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/DevOps-and-Infrastructure)
 - [Data Science and Machine Learning](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/Data-Science-and-Machine-Learning)
 - Machine Learning in Finance
 - Mobile App Development
