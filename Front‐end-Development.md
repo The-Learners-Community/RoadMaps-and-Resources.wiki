@@ -1,4 +1,4 @@
-# Roadmap
+# ROADMAP
 
 Welcome to the Front-End Developer Roadmap! This guide is designed to take you from a beginner to an expert in front-end development. Each section covers essential topics and skills you need to become a proficient front-end developer. 
 
@@ -262,7 +262,7 @@ Inspired by [roadmap.sh/frontend](https://roadmap.sh/frontend)
 
 ---
 
-# Projects - Beginner to Master
+# PROJECTS - Beginner to Master
 
 ## Beginner Level
 
