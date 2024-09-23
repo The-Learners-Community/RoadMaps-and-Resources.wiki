@@ -1,6 +1,6 @@
 # ROADMAP
 
-Welcome to the Back-End Developer Roadmap! This guide is designed to take you from a beginner to an expert in back-end development. Each section covers essential topics and skills you need to become a proficient back-end developer. 
+Welcome to the Back-End Developer Roadmap! This guide is designed to take you from a beginner to an expert in back-end development. Each section covers essential topics and skills you need to become proficient and dangerous. 
 
 Checkout [roadmap.sh/backend](https://roadmap.sh/backend)
 
