@@ -23,7 +23,9 @@ Develop a basic to-do list application where users can add, delete, and check of
 Build a functional calculator that performs basic arithmetic operations. This project will strengthen your understanding of event handling in JavaScript.
 
 ### 5. Interactive Quiz
-Create a multiple-choice quiz application that shows immediate feedback. Use JavaScript to handle logic and user interactions.
+Create a multiple-choice quiz application that shows immediate feedback. Use JavaScript to handle logic and user interactions.  
+  
+
 
 ## Intermediate Level
 
@@ -40,7 +42,9 @@ Build the front-end of a chat application using WebSockets or a library like Soc
 Create an interactive restaurant menu where users can filter items based on categories or dietary restrictions. Use JavaScript for dynamic filtering.
 
 ### 10. Image Gallery with Lightbox
-Develop an image gallery where clicking a thumbnail opens a larger version in a lightbox. Implement smooth transitions and responsive design.
+Develop an image gallery where clicking a thumbnail opens a larger version in a lightbox. Implement smooth transitions and responsive design.  
+  
+
 
 ## Advanced Level
 
@@ -57,7 +61,9 @@ Create a dashboard that visualizes data using charts and graphs. Use libraries l
 Develop a multi-step form with client-side validation and error handling. Use Regular Expressions and provide user feedback.
 
 ### 15. Full-Featured Social Media Frontend
-Build the front-end of a social media application. Include features like user profiles, posts, comments, likes, and real-time notifications.
+Build the front-end of a social media application. Include features like user profiles, posts, comments, likes, and real-time notifications.  
+  
+
 
 ---
 
