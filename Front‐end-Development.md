@@ -64,7 +64,6 @@ Develop a multi-step form with client-side validation and error handling. Use Re
 Build the front-end of a social media application. Include features like user profiles, posts, comments, likes, and real-time notifications.  
   
 
-
 ---
 
 *Happy coding and learning!*
