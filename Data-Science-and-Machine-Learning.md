@@ -3,7 +3,6 @@
 Welcome to the Data Science and Machine Learning Roadmap! This guide is designed to take you from a beginner to an expert in Data Science and Machine Learning. Each section covers essential topics and skills you need to become proficient and dangerous. 
 
 Checkout [roadmap.sh/datastructures-and-algorithms](https://roadmap.sh/datastructures-and-algorithms)
-<a href="https://roadmap.sh/datastructures-and-algorithms" target="_blank">roadmap.sh/datastructures-and-algorithms</a>
 
 ---
 
