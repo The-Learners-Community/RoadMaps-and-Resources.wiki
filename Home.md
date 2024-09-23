@@ -35,6 +35,7 @@ This repository is dedicated to providing structured and detailed learning paths
 - [Front-End Development](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/Front%E2%80%90end-Development)
 - Back-End Development
 - Full-Stack Development
+- Data Structures and Algorithms
 - DevOps and Infrastructure
 - Data Science and Machine Learning
 - Mobile App Development
