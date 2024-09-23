@@ -3,7 +3,7 @@ This repository is dedicated to providing structured and detailed learning paths
 
 ---
 
-🎯 **Objectives**
+## 🎯 **Objectives**
 
 - **Multi-Disciplinary Paths**: Cover a wide range of subjects beyond front-end development, including back-end, full-stack, DevOps, data science, cybersecurity, and more.
 - **Structured Learning**: Offer organized paths that take you from fundamental concepts to advanced topics in a systematic manner.
@@ -12,7 +12,7 @@ This repository is dedicated to providing structured and detailed learning paths
 
 ---
 
-👥 **Who Is This For?**
+## 👥 **Who Is This For?**
 
 - **Beginners**: Individuals new to a subject looking for a clear starting point.
 - **Intermediate Learners**: Those with some experience aiming to deepen their understanding.
@@ -21,7 +21,7 @@ This repository is dedicated to providing structured and detailed learning paths
 
 ---
 
-🚀 **How to Use This Repository**
+## 🚀 **How to Use This Repository**
 
 1. **Choose a Path**: Select the subject or field you're interested in from our list of available roadmaps.
 2. **Follow the Roadmap**: Begin with foundational topics and progress towards advanced concepts.
@@ -30,7 +30,7 @@ This repository is dedicated to providing structured and detailed learning paths
 
 ---
 
-📚 **Available Roadmaps**
+## 📚 **Available Roadmaps**
 
 - Front-End Development
 - Back-End Development
@@ -47,7 +47,7 @@ This repository is dedicated to providing structured and detailed learning paths
 
 ---
 
-🤝 **Contributing**
+## 🤝 **Contributing**
 
 We believe in collaborative learning and welcome contributions from everyone:
 
