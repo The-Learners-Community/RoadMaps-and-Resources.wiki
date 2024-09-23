@@ -3,8 +3,8 @@
 Welcome to the Data Science and Machine Learning Roadmap! This guide is designed to take you from a beginner to an expert in Data Science and Machine Learning. Each section covers essential topics and skills you need to become proficient and dangerous. 
 
 Checkout 
-[roadmap.sh/ai/machine-learning-in-finance](https://roadmap.sh/ai/machine-learning-in-finance)
-[roadmap.sh/ai/advanced-machine-learning-in-finance](https://roadmap.sh/ai/advanced-machine-learning-in-finance)
+- [roadmap.sh/ai/machine-learning-in-finance](https://roadmap.sh/ai/machine-learning-in-finance)
+- [roadmap.sh/ai/advanced-machine-learning-in-finance](https://roadmap.sh/ai/advanced-machine-learning-in-finance)
 
 ---
 
