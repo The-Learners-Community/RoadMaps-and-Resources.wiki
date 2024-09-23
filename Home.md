@@ -21,7 +21,7 @@ This repository is dedicated to providing structured and detailed learning paths
 
 ---
 
-## 🚀 **How to Use This Repository**
+## 🚀 **Usage Guide**
 
 1. **Choose a Path**: Select the subject or field you're interested in from our list of available roadmaps.
 2. **Follow the Roadmap**: Begin with foundational topics and progress towards advanced concepts.
