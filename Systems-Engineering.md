@@ -2,7 +2,9 @@
 
 Welcome to the Systems Engineering Roadmap! This guide is designed to take you from a beginner to an expert in Systems Engineering. Each section covers essential topics and skills you need to become proficient and dangerous. 
 
-Checkout [roadmap.sh/ai/systems-engineering-wfcyo](https://roadmap.sh/ai/systems-engineering-wfcyo)
+Checkout 
+- [roadmap.sh/ai/systems-engineering-wfcyo](https://roadmap.sh/ai/systems-engineering-wfcyo)
+- [roadmap.sh/ai/embedded-systems-engineering-lubvs](https://roadmap.sh/ai/embedded-systems-engineering-lubvs)
 
 ---
 
