@@ -39,12 +39,12 @@ This repository is dedicated to providing structured and detailed learning paths
 - [DevOps and Infrastructure](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/DevOps-and-Infrastructure)
 - [Data Science and Machine Learning](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/Data-Science-and-Machine-Learning)
 - [Machine Learning in Finance](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/Machine-Learning-in-Finance)
-- Systems Engineering
+- [Systems Engineering](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/Systems-Engineering)
 - Mobile App Development
 - Cybersecurity
 - Cloud Computing
 - Artificial Intelligence
-- **And Many More!**
+- **And Many More to Come!!!**
 
 *(Visit the repository to explore all available learning paths.)*
 
