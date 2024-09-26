@@ -32,18 +32,18 @@ This repository is dedicated to providing structured and detailed learning paths
 
 ## 📚 **Available Roadmaps**
 
-- [Front-End Development](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/Front%E2%80%90end-Development)
-- [Back-End Development](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/Back%E2%80%90end-Development)
-- [Full-Stack Development](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/Full-Stack-Development)
-- [Data Structures and Algorithms](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/Data-Structures-and-Algorithms)
-- [DevOps and Infrastructure](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/DevOps-and-Infrastructure)
-- [Data Science and Machine Learning](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/Data-Science-and-Machine-Learning)
-- [Machine Learning in Finance](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/Machine-Learning-in-Finance)
-- [Systems Engineering](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/Systems-Engineering)
-- Mobile App Development
-- Cybersecurity
-- Cloud Computing
 - Artificial Intelligence
+- [Back-End Development](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/Back%E2%80%90end-Development)
+- Cybersecurity
+- [Data Structures and Algorithms](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/Data-Structures-and-Algorithms)
+- [Data Science and Machine Learning](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/Data-Science-and-Machine-Learning)
+- [DevOps and Infrastructure](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/DevOps-and-Infrastructure)
+- [Front-End Development](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/Front%E2%80%90end-Development)
+- [Full-Stack Development](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/Full-Stack-Development)
+- [Machine Learning in Finance](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/Machine-Learning-in-Finance)
+- Mobile App Development
+- [Quantitative Finance](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/Quantitative-Finance)
+- [Systems Engineering](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/Systems-Engineering)
 - **And Many More to Come!!!**
 
 *(Visit the repository to explore all available learning paths.)*
