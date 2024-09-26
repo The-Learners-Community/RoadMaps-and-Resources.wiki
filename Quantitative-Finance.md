@@ -4,7 +4,7 @@ Welcome to the Quantitative Finance Roadmap! This guide is designed to take you 
 
 Checkout 
 - [roadmap.sh/ai/quantitative-finance-mastery](https://roadmap.sh/ai/quantitative-finance-mastery-q9vlb)
-- [https://roadmap.sh/ai/quant-finance-mathematics-economics-ml](https://roadmap.sh/ai/quantitative-finance-mathematics-economics-machine-learning-python-database-management-c-and-high-performance-computing-skills)
+- [roadmap.sh/ai/quant-finance-mathematics-economics-ml](https://roadmap.sh/ai/quantitative-finance-mathematics-economics-machine-learning-python-database-management-c-and-high-performance-computing-skills)
 
 ---
 
