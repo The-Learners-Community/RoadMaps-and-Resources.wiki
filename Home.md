@@ -34,6 +34,7 @@ This repository is dedicated to providing structured and detailed learning paths
 
 - [Artificial Intelligence](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/Artificial-Intelligence)
 - [Back-End Development](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/Back%E2%80%90end-Development)
+- [Blockchain](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/Blockchain)
 - [Cryptography](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/Cryptography)
 - [Cybersecurity](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/Cybersecurity)
 - [Data Structures and Algorithms](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/Data-Structures-and-Algorithms)
