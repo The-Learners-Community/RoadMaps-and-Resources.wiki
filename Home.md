@@ -42,6 +42,7 @@ This repository is dedicated to providing structured and detailed learning paths
 - [DevOps and Infrastructure](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/DevOps-and-Infrastructure)
 - [Front-End Development](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/Front%E2%80%90end-Development)
 - [Full-Stack Development](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/Full-Stack-Development)
+- [Human-Computer Interaction](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/Human-Computer-Interaction)
 - [Machine Learning in Finance](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/Machine-Learning-in-Finance)
 - [Mobile App Development](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/Mobile-App-Development)
 - [Quantitative Finance](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/Quantitative-Finance)
