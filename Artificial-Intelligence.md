@@ -3,10 +3,10 @@
 Welcome to the Artificial Intelligence Roadmap! This guide is designed to take you from a beginner to an expert in Artificial Intelligence. Each section covers essential topics and skills you need to become proficient and dangerous. 
 
 Resources 
-- [Artificial Intelligence and Data Science](https://roadmap.sh/ai-data-scientist)
-- [AI Engineering](https://roadmap.sh/ai/ai-engineering-fkj67)
-- [Machine Learning](https://roadmap.sh/ai/artificial-intelligence-and-machine-learning-uaxl8)
-- [Advanced Artificial Intelligence Engineering](https://roadmap.sh/ai/advanced-artificial-intelligence-engineering)
+- [Artificial Intelligence and Data Science RoadMap](https://roadmap.sh/ai-data-scientist)
+- [AI Engineering RoadMap](https://roadmap.sh/ai/ai-engineering-fkj67)
+- [Machine Learning RoadMap](https://roadmap.sh/ai/artificial-intelligence-and-machine-learning-uaxl8)
+- [Advanced Artificial Intelligence Engineering RoadMap](https://roadmap.sh/ai/advanced-artificial-intelligence-engineering)
 - [Practical Deep Learning for Coders](https://course.fast.ai/Resources/book.html)
 
 ---
