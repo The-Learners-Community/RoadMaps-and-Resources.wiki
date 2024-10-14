@@ -39,6 +39,7 @@ This repository is dedicated to providing structured and detailed learning paths
 - [Cybersecurity](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/Cybersecurity)
 - [Data Structures and Algorithms](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/Data-Structures-and-Algorithms)
 - [Data Science and Machine Learning](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/Data-Science-and-Machine-Learning)
+- [Deep Learning](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/Deep-Learning)
 - [DevOps and Infrastructure](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/DevOps-and-Infrastructure)
 - [Front-End Development](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/Front%E2%80%90end-Development)
 - [Full-Stack Development](https://github.com/The-Learners-Community/RoadMaps-and-Resources/wiki/Full-Stack-Development)
