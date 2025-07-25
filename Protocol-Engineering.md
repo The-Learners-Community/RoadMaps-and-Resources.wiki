@@ -6,7 +6,7 @@ Welcome to the Protocol Engineering Roadmap! This guide is designed to take you 
 [Protocol Engineering](https://roadmap.sh/ai/advanced-protocol-engineering-1746646357449)
 
 
-# Protocol Engineering Project Roadmap
+# Project Roadmap
 
 ## Beginner Projects
 
